@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://matcha.mizu.sh/matcha.css">
+</head>
+
+<body>
+    <h1>Simple Form Demo CBV</h1>
+
+    <form action="/demo/form-demo-cbv/" method="POST">
+        {% csrf_token %}
+        <div>
+            <label>Name</label>
+            <input type="text" name="name" value="Hasin">
+        </div>
+
+        <div>
+            <label>Email</label>
+            <input type="email" name="email" value="hasin@example.com">
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>
